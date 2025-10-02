@@ -1,0 +1,19 @@
+# Core requirements for Hackathon in a Box
+# Minimal set to avoid dependency conflicts
+
+# Core LangGraph and LangChain
+langgraph==0.5.3
+langchain==0.3.26
+langchain-openai==0.3.28
+python-dotenv==1.0.0
+pydantic==2.11.7
+
+# Testing
+pytest==7.4.2
+pytest-mock==3.15.0
+
+# Optional dependencies (install separately if needed)
+# PyGithub==2.8.1
+# python-pptx==1.0.2
+# jira==3.10.5
+# playwright==1.53.0

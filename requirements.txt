@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-openai
+python-dotenv
+pydantic
+PyGithub
+python-pptx
+jira
+python-multipart
+httpx
+pytest
+pytest-mock
+
+# Optional dependencies for HTML to PNG conversion
+playwright>=1.40.0

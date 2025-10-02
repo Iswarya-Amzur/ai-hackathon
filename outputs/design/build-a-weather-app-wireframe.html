@@ -1,0 +1,133 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App Wireframe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+        nav {
+            margin: 10px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        main {
+            padding: 15px;
+        }
+        .weather-card {
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        .weather-card h2 {
+            margin: 0;
+        }
+        .forecast {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .forecast-item {
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 5px;
+            flex: 1 1 calc(33% - 10px);
+            box-sizing: border-box;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #ffffff;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Weather App</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Forecast</a>
+            <a href="#">Alerts</a>
+            <a href="#">Settings</a>
+        </nav>
+    </header>
+    <main>
+        <div class="weather-card">
+            <h2>Current Weather</h2>
+            <p>Location: City Name</p>
+            <p>Temperature: 75°F</p>
+            <p>Condition: Sunny</p>
+        </div>
+        <h2>7-Day Forecast</h2>
+        <div class="forecast">
+            <div class="forecast-item">
+                <h3>Mon</h3>
+                <p>High: 80°F</p>
+                <p>Low: 60°F</p>
+                <p>Condition: Partly Cloudy</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Tue</h3>
+                <p>High: 78°F</p>
+                <p>Low: 62°F</p>
+                <p>Condition: Rain</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Wed</h3>
+                <p>High: 82°F</p>
+                <p>Low: 64°F</p>
+                <p>Condition: Sunny</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Thu</h3>
+                <p>High: 76°F</p>
+                <p>Low: 58°F</p>
+                <p>Condition: Cloudy</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Fri</h3>
+                <p>High: 79°F</p>
+                <p>Low: 61°F</p>
+                <p>Condition: Rain</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Sat</h3>
+                <p>High: 81°F</p>
+                <p>Low: 63°F</p>
+                <p>Condition: Sunny</p>
+            </div>
+            <div class="forecast-item">
+                <h3>Sun</h3>
+                <p>High: 77°F</p>
+                <p>Low: 60°F</p>
+                <p>Condition: Windy</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Weather App. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+```

@@ -1,0 +1,113 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App Wireframe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+        }
+        main {
+            padding: 20px;
+        }
+        .category {
+            background-color: #e9e9e9;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .todo-item {
+            background-color: #ffffff;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .input-area {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+        }
+        input[type="text"] {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+        button {
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ffffff;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Todo List App</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Categories</a>
+            <a href="#">Settings</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Your Tasks</h2>
+        <div class="input-area">
+            <input type="text" placeholder="Add a new task...">
+            <button>Add Task</button>
+        </div>
+        <div class="category">
+            <h3>Work</h3>
+            <div class="todo-item">Task 1 - Work</div>
+            <div class="todo-item">Task 2 - Work</div>
+        </div>
+        <div class="category">
+            <h3>Personal</h3>
+            <div class="todo-item">Task 1 - Personal</div>
+            <div class="todo-item">Task 2 - Personal</div>
+        </div>
+        <div class="category">
+            <h3>Shopping</h3>
+            <div class="todo-item">Task 1 - Shopping</div>
+            <div class="todo-item">Task 2 - Shopping</div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Todo List App</p>
+    </footer>
+</body>
+</html>
+```

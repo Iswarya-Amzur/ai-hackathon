@@ -1,0 +1,91 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Notes App Wireframe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px;
+        }
+        main {
+            padding: 20px;
+        }
+        .note-list {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .note-item {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 10px 0;
+        }
+        .note-item:last-child {
+            border-bottom: none;
+        }
+        .note-editor {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Notes</a>
+            <a href="#">Settings</a>
+        </nav>
+    </header>
+    <main>
+        <section class="note-list">
+            <h2>My Notes</h2>
+            <div class="note-item">Note 1: Placeholder content...</div>
+            <div class="note-item">Note 2: Placeholder content...</div>
+            <div class="note-item">Note 3: Placeholder content...</div>
+        </section>
+        <section class="note-editor">
+            <h2>Create a New Note</h2>
+            <textarea rows="5" style="width: 100%; padding: 10px; border: 1px solid #e0e0e0; border-radius: 5px;"></textarea>
+            <button class="button">Save Note</button>
+        </section>
+    </main>
+</body>
+</html>
+```

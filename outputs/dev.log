@@ -1,0 +1,33 @@
+2025-10-02 23:22:41,813 - INFO - Reading wireframe from: outputs\design\build-a-simple-notes-app-wireframe.html
+2025-10-02 23:22:41,813 - INFO - Successfully loaded wireframe content for code generation
+2025-10-02 23:22:41,816 - INFO - Generating code scaffold with LLM...
+2025-10-02 23:23:15,348 - INFO - Successfully validated 6 files from JSON
+2025-10-02 23:23:15,348 - INFO - Successfully generated 6 files on attempt 1
+2025-10-02 23:23:16,706 - INFO - Creating repository: build-a-simple-notes-app-1759427596
+2025-10-02 23:23:32,924 - INFO - Repository created successfully: https://github.com/Iswarya-Amzur/build-a-simple-notes-app-1759427596
+2025-10-02 23:23:32,925 - INFO - Development phase completed successfully
+2025-10-02 23:25:19,902 - INFO - Reading wireframe from: outputs\design\build-a-simple-notes-app-wireframe.html
+2025-10-02 23:25:19,910 - INFO - Successfully loaded wireframe content for code generation
+2025-10-02 23:25:19,910 - INFO - Generating code scaffold with LLM...
+2025-10-02 23:25:43,032 - ERROR - LLM scaffold generation failed after all retries: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-rOBtKIfLtCjtkYHEPxMhajtr on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}
+2025-10-02 23:25:43,032 - INFO - Creating default full-stack scaffold as fallback
+2025-10-02 23:25:44,467 - INFO - Creating repository: build-a-simple-notes-app-1759427744
+2025-10-02 23:26:05,138 - INFO - Repository created successfully: https://github.com/Iswarya-Amzur/build-a-simple-notes-app-1759427744
+2025-10-02 23:26:05,141 - INFO - Development phase completed successfully
+2025-10-02 23:28:00,455 - INFO - Reading wireframe from: outputs\design\build-a-simple-notes-app-wireframe.html
+2025-10-02 23:28:00,458 - INFO - Successfully loaded wireframe content for code generation
+2025-10-02 23:28:00,460 - INFO - Generating code scaffold with LLM...
+2025-10-02 23:28:56,976 - INFO - Successfully validated 6 files from JSON
+2025-10-02 23:28:56,976 - INFO - Successfully generated 6 files on attempt 1
+2025-10-02 23:28:58,199 - INFO - Creating repository: build-a-simple-notes-app-1759427938
+2025-10-02 23:29:17,862 - INFO - Repository created successfully: https://github.com/Iswarya-Amzur/build-a-simple-notes-app-1759427938
+2025-10-02 23:29:17,862 - INFO - Development phase completed successfully
+2025-10-02 23:31:51,856 - INFO - Reading wireframe from: outputs\design\build-a-simple-notes-app-wireframe.html
+2025-10-02 23:31:51,858 - INFO - Successfully loaded wireframe content for code generation
+2025-10-02 23:31:51,858 - INFO - Generating code scaffold with LLM...
+2025-10-02 23:32:47,139 - WARNING - Strategy 1 failed - JSON decode error: Unterminated string starting at: line 2 column 36 (char 37)
+2025-10-02 23:32:47,139 - INFO - Successfully validated 5 files from JSON
+2025-10-02 23:32:47,139 - INFO - Successfully generated 5 files on attempt 1
+2025-10-02 23:32:48,402 - INFO - Creating repository: build-a-simple-notes-app-1759428168
+2025-10-02 23:33:02,326 - INFO - Repository created successfully: https://github.com/Iswarya-Amzur/build-a-simple-notes-app-1759428168
+2025-10-02 23:33:02,326 - INFO - Development phase completed successfully

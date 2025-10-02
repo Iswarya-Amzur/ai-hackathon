@@ -1,0 +1,108 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Music App Wireframe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px;
+        }
+        main {
+            padding: 15px;
+        }
+        section {
+            margin-bottom: 20px;
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .playlist {
+            display: flex;
+            flex-direction: column;
+        }
+        .song {
+            padding: 10px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .song:last-child {
+            border-bottom: none;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #ffffff;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Search</a>
+        <a href="#">Library</a>
+        <a href="#">Profile</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h1>Welcome to Simple Music App</h1>
+        <p>Your go-to app for discovering and enjoying music.</p>
+    </section>
+
+    <section>
+        <h2>Featured Playlists</h2>
+        <div class="playlist">
+            <div class="song">Chill Vibes</div>
+            <div class="song">Top Hits 2023</div>
+            <div class="song">Workout Mix</div>
+            <div class="song">Throwback Classics</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Recently Played</h2>
+        <div class="playlist">
+            <div class="song">Song Title 1</div>
+            <div class="song">Song Title 2</div>
+            <div class="song">Song Title 3</div>
+            <div class="song">Song Title 4</div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2023 Simple Music App</p>
+</footer>
+
+</body>
+</html>
+```
